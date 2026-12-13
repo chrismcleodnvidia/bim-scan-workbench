@@ -1,0 +1,11 @@
+# BIM Scan Workbench
+
+Agent-readable reference application for USD building inspection and optional RTX LiDAR.
+
+- [Instructions](AGENTS.md)
+- [Overview](README.md)
+- [Setup](docs/setup.md)
+- [Architecture](docs/architecture.md)
+- [Exporter adaptation](docs/exporter-adaptation.md)
+- [Data contract](docs/data-contract.md)
+- [Validation](docs/validation.md)

@@ -1,0 +1,7 @@
+# Authoring/planning environment. Install pxr from a compatible OpenUSD distribution.
+# Keep this separate from Isaac Sim's bundled Python environment.
+usd-core
+numpy
+scipy
+warp-lang
+pillow

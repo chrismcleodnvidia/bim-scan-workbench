@@ -1,0 +1,10 @@
+data/
+.cache/
+logs/
+.venv*/
+__pycache__/
+*.pyc
+local-config.json
+.pipeline.lock
+web/vendor/*.js
+node_modules/
